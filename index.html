@@ -1,1 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kayton Miller | Portfolio</title>
+    <style>
+        :root {
+            --primary: #2d3436;
+            --accent: #0984e3;
+            --text: #636e72;
+            --bg: #f9f9f9;
+        }
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            color: var(--primary);
+            background-color: var(--bg);
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background: white;
+            padding: 3rem 1rem;
+            text-align: center;
+            border-bottom: 3px solid var(--accent);
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        h1 { margin: 0; font-size: 2.5rem; color: var(--primary); }
+        h2 { color: var(--accent); border-bottom: 2px solid #ddd; padding-bottom: 0.5rem; margin-top: 2rem; }
+        h3 { margin-bottom: 0; }
+
+        .contact-info { margin-top: 1rem; color: var(--text); }
+        .contact-info a { color: var(--accent); text-decoration: none; }
+
+        .section { background: white; padding: 1.5rem; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+        
+        .job-meta { color: var(--text); font-style: italic; font-size: 0.9rem; margin-bottom: 0.5rem; }
+        
+        ul { padding-left: 1.2rem; }
+        li { margin-bottom: 0.5rem; }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+        }
+
+        .badge {
+            background: #e1f5fe;
+            color: #01579b;
+            padding: 0.5rem;
+            border-radius: 4px;
+            text-align: center;
+            font-size: 0.9rem;
+            font-weight: bold;
+        }
+
+        footer { text-align: center; padding: 2rem; color: var(--text); font-size: 0.8rem; }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Kayton Miller</h1>
+    <div class="contact-info">
+        Valley, NE | <a href="mailto:kaytonmiller@icloud.com">kaytonmiller@icloud.com</a> | 308-708-9500
+    </div>
+</header>
+
+<div class="container">
+
+    <section class="section">
+        <h2>Skills & Certifications</h2>
+        <div class="skills-grid">
+            <div class="badge">Microsoft Certified</div>
+            <div class="badge">Certified Nursing Assistant</div>
+            <div class="badge">Certified Medication Aide</div>
+            <div class="badge">Time Management</div>
+            <div class="badge">ShipHero & Square POS</div>
+            <div class="badge">Compassionate Care</div>
+        </div>
+        <ul>
+            <li>Excellent multitasking, organization, and time management.</li>
+            <li>Quick to learn new software and technologies.</li>
+        </ul>
+    </section>
+
+    <section class="section">
+        <h2>Work Experience</h2>
+
+        <div>
+            <h3>Shipper, Picker, Seller</h3>
+            <div class="job-meta">Dux Bux Hunting Co. / BeefCake Jerky | June 2025 – Present</div>
+            <ul>
+                <li>Processed 100+ daily shipments adhering to carrier-specific regulations.</li>
+                <li>Maintained high order-picking accuracy, increasing customer satisfaction.</li>
+                <li>Managed inventory using ShipHero and handled transactions via Square/Tap to Pay.</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>Office Assistant</h3>
+            <div class="job-meta">Ray Brown and Associates | Jan 2020 – Present</div>
+            <ul>
+                <li>Manage website content and respond to client inquiries.</li>
+                <li>Input critical data and take meeting minutes.</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3>CNA</h3>
+            <div class="job-meta">Brookestone Gardens | Oct 2023 – July 2024</div>
+            <ul>
+                <li>Provided daily living aid and charted patient information digitally.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Education</h2>
+        <div>
+            <h3>University of Nebraska–Lincoln</h3>
+            <p><strong>Bachelor’s Degree in Business Management</strong> (In Progress)<br>
+            Expected Graduation: May 2028</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2>Activities & Awards</h2>
+        <ul>
+            <li>Dean's List</li>
+            <li>Member of Pi Beta Phi Sorority</li>
+            <li>Arrow-board Committee</li>
+        </ul>
+    </section>
+
+</div>
+
+<footer>
+    &copy; 2026 Kayton Miller. Built with GitHub Pages.
+</footer>
+
+</body>
+</html>
